@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Daymark</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070b1a"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';script-src 'self' 'unsafe-inline';style-src 'unsafe-inline';img-src 'self' data:;connect-src 'self' https://*.supabase.co https://script.google.com https://script.googleusercontent.com">
+<style>
+:root{color-scheme:light dark;--bg:#eef2ef;--card:#fff;--ink:#14231f;--mut:#566a64;--acc:#1f4e46;--on:#fff;--hi:#e0a526}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1917;--card:#182522;--ink:#e6efec;--mut:#9bb0a9;--acc:#7fd0bd;--on:#0f1917}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif;padding:env(safe-area-inset-top) 0 90px}
+main{max-width:640px;margin:auto;padding:16px}h1{font-size:1.9rem;margin:8px 0}h2{font-size:1.1rem;margin:0 0 8px}
+section{background:var(--card);border-radius:14px;padding:14px;margin:12px 0}
+input,select,button{font:inherit;padding:10px;border-radius:8px;border:1px solid var(--mut);background:var(--card);color:var(--ink);min-width:0}
+button{background:var(--acc);color:var(--on);border:0}form{display:flex;flex-wrap:wrap;gap:8px}form input,form select{flex:1 1 110px}
+.r{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #8884}
+.x{background:none;color:var(--mut)}progress{width:100%;accent-color:var(--hi)}small{color:var(--mut)}img{width:100%;border-radius:10px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;overflow-x:auto;background:var(--card);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+nav button{flex:1;background:none;color:var(--mut);padding:10px 6px}nav button[aria-current=page]{background:var(--acc);color:var(--on)}
+
+:root{color-scheme:dark;--bg:#070b1a;--card:#0f1730;--ink:#e8edff;--mut:#93a0c8;--acc:#5ad1ff;--on:#04101c;--hi:#a78bfa}
+section{border:1px solid #5ad1ff55;border-radius:2px;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);box-shadow:inset 0 0 24px #5ad1ff18}
+.rank{font-size:4rem;font-weight:900;color:var(--hi);text-shadow:0 0 18px var(--hi);line-height:1}
+</style></head><body><header style="display:flex;gap:10px;align-items:center;justify-content:center;padding:8px"><img src="icon-192.png" alt="" style="width:36px"><b>Daymark</b></header><main id="m"></main><nav id="n"></nav><script src="app.js"></script><script src="cloud.js"></script></body></html>
